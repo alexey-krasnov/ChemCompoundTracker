@@ -1,0 +1,33 @@
+*.zip
+.DS_Store
+*pytest_cache/
+__pycache__/
+*.csv
+*.parquet
+*.xml
+*.gz
+*.egg-info
+misc
+build/
+dist/
+*.egg
+
+# Include all files in the tests and examples directory
+!tests/
+!tests/**
+!examples/
+!examples/**
+
+# Ignore .DS_Store and __pycache__ in tests directory
+tests/**/.DS_Store
+tests/**/__pycache__/
+*.invalid
+
+data
+notebooks/workflow.ipynb
+
+config.yaml
+
+.env
+
+misc
