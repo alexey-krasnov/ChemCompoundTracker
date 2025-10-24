@@ -6,7 +6,7 @@ __pycache__/
 *.parquet
 *.xml
 *.gz
-*.egg-info
+*.egg-info/
 misc
 build/
 dist/
@@ -23,7 +23,6 @@ tests/**/.DS_Store
 tests/**/__pycache__/
 *.invalid
 
-data
 notebooks/workflow.ipynb
 
 config.yaml

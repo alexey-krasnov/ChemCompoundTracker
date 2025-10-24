@@ -1,3 +1,5 @@
+__version__ = '0.0.1'
+
 from .compound_tracker import ChemCompoundTracker
 
-__version__ = "0.0.1"
+__all__ = ['ChemCompoundTracker', '__version__']

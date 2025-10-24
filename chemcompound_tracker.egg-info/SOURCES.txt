@@ -1,9 +1,0 @@
-README.md
-setup.py
-chemcompound_tracker/__init__.py
-chemcompound_tracker/compound_tracker.py
-chemcompound_tracker.egg-info/PKG-INFO
-chemcompound_tracker.egg-info/SOURCES.txt
-chemcompound_tracker.egg-info/dependency_links.txt
-chemcompound_tracker.egg-info/requires.txt
-chemcompound_tracker.egg-info/top_level.txt

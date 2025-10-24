@@ -1,3 +1,4 @@
-pandas
-rdkit
+pandas>= 2.2.3
+rdkit>=2024.3.6
+matplotlib>=3.10.3
 
