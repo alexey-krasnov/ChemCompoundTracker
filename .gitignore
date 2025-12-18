@@ -2,7 +2,6 @@
 .DS_Store
 *pytest_cache/
 __pycache__/
-*.csv
 *.parquet
 *.xml
 *.gz
@@ -11,7 +10,6 @@ misc
 build/
 dist/
 *.egg
-
 # Include all files in the tests and examples directory
 !tests/
 !tests/**

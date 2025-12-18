@@ -11,12 +11,6 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
-CSV_PATH = "data/chem_gt_sample_50.csv"
-# Initialize session state
-if 'tracker' not in st.session_state:
-    st.session_state.tracker = ChemCompoundTracker(CSV_PATH)
-# Use tracker from session state throughout the app
-tracker = st.session_state.tracker
 
 # Sidebar navigation
 st.sidebar.title("🧪 ChemCompound Tracker")
@@ -36,6 +30,13 @@ if uploaded_file is not None:
         st.sidebar.success(f"✅ Loaded {len(st.session_state.tracker.df)} compounds")
     except Exception as e:
         st.sidebar.error(f"Error loading file: {e}")
+else:
+    # Initialize session state
+    if 'tracker' not in st.session_state:
+        # CSV_PATH = "data/chem_gt_sample_50.csv"
+        CSV_PATH = "/Users/alekseikrasov/Desktop/OntoChem/work/training_courses/ai-hack-day_24.11.2025/data/chem_gt_inchi_key_smiles.csv"
+        st.session_state.tracker = ChemCompoundTracker(CSV_PATH)
+
 
 # Check if tracker is loaded
 if st.session_state.tracker is None:
